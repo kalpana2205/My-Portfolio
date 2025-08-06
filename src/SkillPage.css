@@ -1,0 +1,80 @@
+
+.skill-section {
+  padding: 100px 55px;
+  background: #e0c3fc;
+  text-align: center;
+  height: 100%;
+  min-height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.skill-title {
+  font-size: 40px;
+  color: #4a148c;
+  margin-bottom: 50px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skill-card {
+  background: rgb(250, 245, 245);
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.skill-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  animation: pop 0.5s ease;
+}
+
+.skill-card h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 10px 10px 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .skill-section {
+    padding: 40px 15px;
+  }
+
+  .skill-title {
+    font-size: 28px;
+  }
+
+  .skill-card {
+    padding: 25px 15px;
+  }
+
+  .skill-icon {
+    font-size: 36px;
+  }
+}

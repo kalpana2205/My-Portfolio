@@ -1,0 +1,205 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container background */
+.container {
+  background: linear-gradient(to right, #8c5f9b, #4e2a69);
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar styles */
+.navbarpage1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #dbdee2;
+  text-shadow: 4px 4px #020003;
+}
+
+.navbarbutton {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.nav-btn {
+  background-color: transparent;
+  border: 2px solid white;
+  padding: 8px 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 8px;
+}
+
+.nav-btn:hover {
+  background-color: white;
+  color: #4e2a69;
+}
+
+/* Hero section */
+.firstcontentimage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px; /* Reduce this value to shrink space */
+  padding: 40px 60px; /* Optional for spacing from page edge */
+}
+
+
+.text-content {
+  margin-top: 40px;
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* or any spacing you prefer */
+}
+
+.image-wrapper {
+  flex-shrink: 0;
+}
+
+/* Image style */
+.kalpana {
+  margin-top: 30px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: solid 2px whitesmoke ;
+  object-fit: cover;
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.3);
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 1.5s ease-in;
+}
+
+.fade-in-delay {
+  animation: fadeIn 2.5s ease-in;
+   font-size: 1.3rem;
+
+}
+.name-highlight {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  color: #201414;
+  padding: 10px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  font-weight: bold;
+  text-shadow: 0 0 10px #ffffffaa;
+}
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid white;
+  animation: typing 3s steps(20) 1, blink 0.5s step-end infinite alternate;
+}
+
+
+.about-section, .contact-section {
+  margin-top: 20px;
+  border-radius: 40px;
+  padding: 60px 40px;
+  background-color: #d4b1ec;
+  color: #333;
+  border-top: 2px solid #ddd;
+}
+
+.about-section h2,
+.contact-section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #0e0611;
+}
+
+.about-section ul {
+  margin-top: 15px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.about-section li::before {
+  content: '✔';
+  margin-right: 10px;
+  color: #2ecc71;
+}
+
+.contact-info p {
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .firstcontentimage {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navbarpage1 {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .text-content {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-section, .contact-section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .contact-info {
+    font-size: 15px;
+  }
+}
+
